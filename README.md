@@ -1,29 +1,27 @@
-# 🚀 Moaz Cloud Engineer Journey
+# 🚀 Mouaz Mansour — Cloud Engineer Journey
 
-**Aspiring Junior Cloud Engineer | RHCSA | AWS Certified Path | Terraform | Python | Bash | KSA PDPL & NCA Compliance Specialist**
+**Linux System Administrator (RHCSA) | IT & Cloud Support | Bash & Python Automation | AWS & Terraform Path | KSA PDPL & NCA Compliance**
 
-![RHCSA](https://img.shields.io/badge/RHCSA-Certified-red)
-![AWS](https://img.shields.io/badge/AWS-Certified-orange)
-![Terraform](https://img.shields.io/badge/Terraform-IaC-7B42BC)
-![Python](https://img.shields.io/badge/Python-3.11-blue)
-![Linux](https://img.shields.io/badge/Linux-Admin-yellow)
+---
 
 ## 👋 About This Journey
 
-Welcome to my public learning portfolio and documentation hub.
+Welcome to my public engineering portfolio and learning hub.
 
-This repository serves as the central showcase of my structured journey to become a professional Junior Cloud Engineer in Saudi Arabia. Every phase, note, and project is built with real hands-on practice, clean documentation, and a strong focus on Saudi regulatory requirements (PDPL, NCA ECC/CCC, and me-south-1 region compliance).
+This repository documents my structured transition from Linux VPS hosting administration and L1/L2 IT support into **Cloud Support, Junior Cloud / DevOps Engineering, and Infrastructure Automation** in Saudi Arabia. Alongside my current hands-on role as a **VPS & Hosting Administrator at Sweesa Tech**, I build practical labs, automation scripts, and documentation aligned with Saudi regulatory requirements (PDPL, NCA ECC/CCC, and regional best practices).
 
-I believe in transparency and quality — recruiters and hiring managers can see exactly what I have learned, built, and how I apply cloud best practices in a KSA context.
+---
 
-## 🎯 Career Objective
+## 🎯 Target Roles
 
-Secure a Junior Cloud Engineer, AWS Cloud Support Associate, or Cloud Operations role.
+Junior Cloud Engineer | Cloud Support Associate | Linux System Administrator | Junior DevOps / SRE / Operations | Technical / IT Support Engineer
+
+---
 
 ## 📊 Progress Tracker
 
 | Phase | Title | Status |
-|-------|-------|--------|
+| --- | --- | --- |
 | 1 | Linux Fundamentals & Bandit Challenges | ✅ Done |
 | 2 | Networking Fundamentals | ✅ Done |
 | 3 | Database Administration | ✅ Done |
@@ -46,135 +44,100 @@ Secure a Junior Cloud Engineer, AWS Cloud Support Associate, or Cloud Operations
 | 20 | AWS Architecture Diagrams | ⬜ Not Started |
 | 21 | Cloud Security Specialization | ⬜ Not Started |
 
+---
+
 ## 📋 Table of Contents
 
-- [🚀 Moaz Cloud Engineer Journey](#-moaz-cloud-engineer-journey)
-  - [👋 About This Journey](#-about-this-journey)
-  - [🎯 Career Objective](#-career-objective)
-  - [📊 Progress Tracker](#-progress-tracker)
-  - [📋 Table of Contents](#-table-of-contents)
-  - [📁 Repository Structure](#-repository-structure)
-  - [✨ Key Highlights of This Journey](#-key-highlights-of-this-journey)
-  - [🇸🇦 KSA Compliance Focus](#-ksa-compliance-focus)
-  - [🏗️ Major Capstone Projects](#️-major-capstone-projects)
-  - [🛠️ Tech Stack](#️-tech-stack)
-  - [📜 Certifications Plan](#-certifications-plan)
-  - [🧭 How to Explore This Repository](#-how-to-explore-this-repository)
-  - [📬 Connect With Me](#-connect-with-me)
-
-## 📁 Repository Structure
-
-```
-moaz-cloud-engineer-journey/
-├── README.md                          ← You are here
-├── roadmap/
-│   └── README.md                      ← Complete roadmap with detailed checklist
-├── phases/
-│   ├── phase-1-linux-fundamentals/
-│   │   ├── course-notes/
-│   │   ├── topics-notes/
-│   │   └── projects/
-│   ├── phase-2-networking/
-│   ├── phase-3-databases/
-│   └── ... (Phase 4 to Phase 21)
-├── ksa-compliance/
-│   ├── pdpl-research.md
-│   ├── nca-ecc-mapping.md
-│   └── compliance-scripts/
-├── interview-prep/
-│   ├── technical-questions.md
-│   ├── behavioral-star.md
-│   ├── project-explanations.md
-│   └── ksa-specific-questions.md
-└── diagrams/                          ← Will contain architecture diagrams (future)
-```
-
-Each phase contains well-organized Markdown notes and fully documented projects with individual README files.
-
-## ✨ Key Highlights of This Journey
-
-- **Solid Foundation First:** Linux, Networking, Databases, Git, Bash, and Python before touching the cloud
-- **Heavy Project Focus:** 3 mini-projects per phase + 6 in Python + 3 major capstones
-- **Real-World Skills:** Automation, IaC (Terraform), Containers, CI/CD, Monitoring & Observability
-- **KSA Market Alignment:** Every major AWS project will be built with `me-south-1` region, encryption, least-privilege IAM, and logging
-- **Transparent Documentation:** Clean notes, professional project READMEs, and progress tracking
-- **Interview Ready:** Dedicated folder with explanations, STAR stories, and KSA-specific answers
-
-## 🇸🇦 KSA Compliance Focus
-
-This journey stands out by integrating Saudi Arabian regulations from early stages:
-
-- **PDPL (Personal Data Protection Law):** Data localization, consent management, breach notification, retention policies
-- **NCA (National Cybersecurity Authority):** Essential Cybersecurity Controls (ECC) and Critical Cybersecurity Controls (CCC)
-- **Regional Best Practices:** Preference for `me-south-1` Riyadh region, data encryption at rest and in transit, audit logging
-- **Practical Implementation:** Region compliance checker script, PDPL compliance guide, and ECC mapping to AWS services
-
-Full compliance documentation and scripts → [`ksa-compliance/`](./ksa-compliance/)
-
-## 🏗️ Major Capstone Projects
-
-These will be the crown jewels of the portfolio:
-
-1. **Official Cloud Resume Challenge**
-   S3 + CloudFront + API Gateway + Lambda + DynamoDB + Terraform + GitHub Actions
-
-2. **Secure 3-Tier Production Application**
-   Custom VPC, public/private subnets, ALB, Auto Scaling Groups, Multi-AZ RDS, KMS encryption, least-privilege IAM
-
-3. **Serverless Event-Driven Backend**
-   S3 event trigger → Lambda processing → DynamoDB storage + SNS notification
-
-Each capstone will include architecture diagrams, cost analysis, compliance considerations, and deployment steps.
-
-## 🛠️ Tech Stack
-
-**Core Technologies**
-
-- Linux Administration & Bash Scripting (RHCSA Certified)
-- Python (Automation, APIs, boto3)
-- Git & GitHub (Branching, CI/CD)
-- AWS Services (EC2, S3, VPC, IAM, RDS, Lambda, ALB, Auto Scaling, CloudFront, Route 53)
-- Infrastructure as Code: Terraform
-- Containers: Docker + Docker Compose
-- Orchestration: Kubernetes (Minikube)
-- CI/CD: GitHub Actions
-- Monitoring: Prometheus + Grafana
-- Databases: SQL (PostgreSQL, MySQL, SQLite), DynamoDB
-
-**Compliance & Design**
-
-- AWS Well-Architected Framework
-- PDPL & NCA ECC Controls
-- Architecture diagramming with draw.io
-
-## 📜 Certifications Plan
-
-- **Red Hat Certified System Administrator (RHCSA)** — ✅ Achieved June 2026 (Verify: [Credly Badge](https://www.credly.com/badges/18470987-677e-41ab-b455-94e895326009))
-- **AWS Certified Solutions Architect – Associate (SAA-C03)** — 🔄 In Progress (Target: Q3 2026)
-- **HashiCorp Certified: Terraform Associate** — ⬜ Planned (Target: Q4 2026)
-
-## 🧭 How to Explore This Repository
-
-- **See current progress** → [`roadmap/README.md`](./roadmap/README.md)
-- **Browse learning notes** → `phases/*/course-notes/` and `phases/*/topics-notes/`
-- **View hands-on projects** → `phases/*/projects/` (each project has its own detailed README)
-- **KSA Compliance** → [`ksa-compliance/`](./ksa-compliance/)
-- **Interview Preparation** → [`interview-prep/`](./interview-prep/)
-
-All notes are written in clean Markdown for easy reading and future reference.
-
-## 📬 Connect With Me
-
-- **LinkedIn:** [Moaz Sabra](https://www.linkedin.com/in/moaz-sabra-3a7565330)
-- **Email:** meez.sabra.111@gmail.com
+* [About This Journey](https://www.google.com/search?q=%23-about-this-journey)
+* [Target Roles](https://www.google.com/search?q=%23-target-roles)
+* [Progress Tracker](https://www.google.com/search?q=%23-progress-tracker)
+* [Repository Structure](https://www.google.com/search?q=%23-repository-structure)
+* [Key Highlights](https://www.google.com/search?q=%23-key-highlights)
+* [KSA Compliance Focus](https://www.google.com/search?q=%23-ksa-compliance-focus)
+* [Major Capstone Projects](https://www.google.com/search?q=%23-major-capstone-projects)
+* [Tech Stack](https://www.google.com/search?q=%23%EF%B8%8F-tech-stack)
+* [Certifications & Credentials](https://www.google.com/search?q=%23-certifications--credentials)
+* [How to Explore This Repository](https://www.google.com/search?q=%23-how-to-explore-this-repository)
+* [Connect With Me](https://www.google.com/search?q=%23-connect-with-me)
 
 ---
 
-**Last Updated:** June 2026
-**Current Phase:** Phase 9 – AWS Solutions Architect Associate (SAA-C03)
-**Overall Status:** Actively building with daily progress
+## 📁 Repository Structure
 
-Thank you for visiting my journey!
-This repository reflects my dedication to mastering cloud engineering with a strong foundation and local market relevance.
+* `README.md` — Main overview and progress tracker
+* `roadmap/README.md` — Complete roadmap with detailed checklist
+* `phases/` — Phase-by-phase learning notes (`course-notes/`, `topics-notes/`) and hands-on `projects/` (Phases 1 to 21)
+* `ksa-compliance/` — `pdpl-research.md`, `nca-ecc-mapping.md`, and `compliance-scripts/`
+* `interview-prep/` — `technical-questions.md`, `behavioral-star.md`, `project-explanations.md`, and `ksa-specific-questions.md`
+* `diagrams/` — Architecture diagrams
 
-Made with love 💜 for cloud technologies
+---
+
+## ✨ Key Highlights
+
+* **Practical Operations + Cloud Path:** Combines real-world Linux VPS administration and IT support experience with a structured cloud and automation roadmap.
+* **Hands-On Focus:** Notes, automation scripts, and lab projects organized phase by phase.
+* **KSA Market Alignment:** Emphasizes regional data residency considerations, encryption at rest and in transit, least-privilege IAM, and audit logging.
+* **Transparent Documentation:** Clear Markdown notes, project READMEs, and honest progress tracking.
+
+---
+
+## 🇸🇦 KSA Compliance Focus
+
+* **PDPL (Personal Data Protection Law):** Data localization, lawful basis/consent concepts, retention, and security safeguards.
+* **NCA (National Cybersecurity Authority):** Essential Cybersecurity Controls (ECC) and Cloud Cybersecurity Controls (CCC) alignment.
+* **Practical Implementation:** Compliance notes and helper scripts in [`ksa-compliance/`](https://www.google.com/search?q=./ksa-compliance/).
+
+---
+
+## 🏗️ Major Capstone Projects
+
+1. **Cloud Resume Challenge** — Static hosting, CDN, serverless API, database, Terraform, and GitHub Actions CI/CD.
+2. **Secure 3-Tier Application Architecture** — Custom VPC, public/private subnets, load balancing, auto scaling, managed database, KMS encryption, and least-privilege IAM.
+3. **Event-Driven Serverless Workflow** — Object storage event trigger, compute processing, data store, and notifications.
+
+---
+
+## 🛠️ Tech Stack
+
+* **Linux & Server Ops:** RHEL, CentOS, Ubuntu, `systemd`, SELinux, LVM, SSH, firewalls, Apache, Nginx, log troubleshooting
+* **Networking:** TCP/IP, DNS, DHCP, routing, subnetting, connectivity diagnostics
+* **Scripting & Automation:** Bash, Python (`boto3`, automation scripts), Git & GitHub, GitHub Actions
+* **Cloud & IaC:** AWS core services (EC2, VPC, S3, IAM, RDS, Lambda, ALB, Auto Scaling, CloudFront, Route 53), Terraform
+* **Containers & Monitoring:** Docker, Docker Compose, Kubernetes (Minikube), Prometheus, Grafana
+* **Databases:** PostgreSQL, MySQL, SQLite, DynamoDB
+
+---
+
+## 📜 Certifications & Credentials
+
+* **Red Hat Certified System Administrator (RHCSA – EX200)** — ✅ Achieved June 2026 (Credential ID: `260-077-532` | [Credly Verification](https://www.credly.com/badges/18470987-677e-41ab-b455-94e895326009))
+* **Saudi Council of Engineers (SCE)** — Accredited Specialist in Computer Science (ID: `1150657`)
+* **AWS Certified Solutions Architect – Associate (SAA-C03)** — 🔄 In Progress
+* **HashiCorp Certified: Terraform Associate** — ⬜ Planned
+
+---
+
+## 🧭 How to Explore This Repository
+
+* **Roadmap & Checklist:** [`roadmap/README.md`](https://www.google.com/search?q=./roadmap/README.md)
+* **Phase Notes & Projects:** `phases/`
+* **KSA Compliance:** [`ksa-compliance/`](https://www.google.com/search?q=./ksa-compliance/)
+* **Interview Prep:** [`interview-prep/`](https://www.google.com/search?q=./interview-prep/)
+
+---
+
+## 📬 Connect With Me
+
+* **LinkedIn:** [Mouaz Mansour](https://linkedin.com/in/mouaz-mansour)
+* **Email:** mouaz.mansour.11@gmail.com
+
+---
+
+**Last Updated:** December 2026
+
+**Current Focus:** Phase 9 – AWS Solutions Architect Associate (SAA-C03)
+
+---
+
+Once you paste and commit this into your `README.md` and pin your top repositories, reply **ok** whenever you're ready for the next step!
