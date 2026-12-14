@@ -139,5 +139,3 @@ Junior Cloud Engineer | Cloud Support Associate | Linux System Administrator | J
 **Current Focus:** Phase 9 – AWS Solutions Architect Associate (SAA-C03)
 
 ---
-
-Once you paste and commit this into your `README.md` and pin your top repositories, reply **ok** whenever you're ready for the next step!
